@@ -14,23 +14,26 @@
 
 I'm an M.S. student in Robotics at Johns Hopkins University. I work on embodied foundation models for robot manipulation, mostly world action models: what a robot's imagined future needs to preserve, how a reasoning agent can read and correct it, and how it can keep improving from the robot's own experience.
 
-- **Now:** leading WASD with Prof. Jiachen Li at Georgia Tech; visiting researcher with Dr. Ji Zhang at the CMU Robotics Institute (agentic VLA)
-- **Incoming:** Research Intern at Meituan · LongCat, embodied foundation model pretraining
+- **Now:** leading the WASD series (agent-guided steering, mid-training, and self-improvement of world action models) with Prof. Jiachen Li at Georgia Tech; visiting researcher with Dr. Ji Zhang at the CMU Robotics Institute (agentic VLA)
 - **Before:** world action model pretraining at Huawei, vision-language navigation at JD Explore Academy, humanoid control at Xiaomi and Tsinghua AIR
 - **Looking for** Fall 2027 Ph.D. positions
 
 ### Selected Work
 
+- **WASD++: Writing Agents Steer Self-Improving Dreams**<br>
+  RSS 2027 (under review) · project lead
+- **WASD+: Multimodal Guidance Mid-Training for World Action Models**<br>
+  ICML 2027 (in submission) · project lead
 - **WASD: Writing Agents Steer Dreams**<br>
-  CVPR 2027 (under review) · project lead · [Project Page](https://wasd-cvpr.github.io/)
+  CVPR 2027 (under review) · project lead · [Project Page](https://wasd-tasl.github.io/)
 - **Utility-WAM: Correcting Future-Induced Action Changes**<br>
-  ICLR 2027 (under review) · [arXiv](https://arxiv.org/abs/2610.39367)
+  ICLR 2027 · [arXiv](https://arxiv.org/abs/2610.39367)
 - **ReSync: Re-Aligning the Two Clocks of Asynchronous World-Action Models**<br>
-  ICLR 2027 (under review) · [arXiv](https://arxiv.org/abs/2609.33944)
+  ICLR 2027 · [arXiv](https://arxiv.org/abs/2609.33944)
+- **RepNWM: Effective Representation Modeling and Exploitation for Navigation World Action Models**<br>
+  CVPR 2027 (under review)
 - **Dual-Anchoring: Addressing State Drift in Vision-Language Navigation**<br>
   ECCV 2026 · [arXiv](https://arxiv.org/abs/2604.17473)
-- **RepNWM: Effective Representation Modeling and Exploitation for Navigation World Action Models**<br>
-  ICLR 2027 (under review)
 - **BAT-Nav: Belief-Based Arbitration and Termination via Remaining Discoverability in Multi-Goal Semantic Navigation**<br>
   ICRA 2027 (under review) · [arXiv](https://arxiv.org/abs/2605.16932)
 
