@@ -22,16 +22,12 @@ I'm an M.S. student in Robotics at Johns Hopkins University. I work on embodied 
 
 - **WASD++: Writing Agents Steer Self-Improving Dreams**<br>
   RSS 2027 (under review) · project lead
-- **WASD+: Multimodal Guidance Mid-Training for World Action Models**<br>
-  ICML 2027 (in submission) · project lead
 - **WASD: Writing Agents Steer Dreams**<br>
   CVPR 2027 (under review) · project lead · [Project Page](https://wasd-tasl.github.io/)
 - **Utility-WAM: Correcting Future-Induced Action Changes**<br>
   ICLR 2027 · [arXiv](https://arxiv.org/abs/2610.39367)
 - **ReSync: Re-Aligning the Two Clocks of Asynchronous World-Action Models**<br>
   ICLR 2027 · [arXiv](https://arxiv.org/abs/2609.33944)
-- **RepNWM: Effective Representation Modeling and Exploitation for Navigation World Action Models**<br>
-  CVPR 2027 (under review)
 - **Dual-Anchoring: Addressing State Drift in Vision-Language Navigation**<br>
   ECCV 2026 · [arXiv](https://arxiv.org/abs/2604.17473)
 - **BAT-Nav: Belief-Based Arbitration and Termination via Remaining Discoverability in Multi-Goal Semantic Navigation**<br>
